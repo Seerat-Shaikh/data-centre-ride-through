@@ -1,0 +1,136 @@
+run,fault,status,seconds_to_99pct,peak_command_pct
+S1_C1_sh0.10_weak_H1.0_u0.5,1,not reached before next fault,,50.0
+S1_C1_sh0.10_weak_H1.0_u0.5,2,not reached before next fault,,92.0
+S1_C1_sh0.10_weak_H1.0_u0.5,3,not reached before next fault,,4.5443
+S1_C1_sh0.10_weak_H1.0_u0.5,4,not reached before next fault,,0.0
+S1_C1_sh0.10_weak_H1.0_u0.5,5,not reached before next fault,,0.0
+S1_C1_sh0.10_weak_H1.0_u0.5,6,not reached by end,,0.0
+S1_C2_sh0.10_weak_H1.0_u0.5,1,not reached before next fault,,50.0
+S1_C2_sh0.10_weak_H1.0_u0.5,2,reached,13.8001,100.0
+S1_C2_sh0.10_weak_H1.0_u0.5,3,not reached before next fault,,56.804
+S1_C2_sh0.10_weak_H1.0_u0.5,4,reached,13.8001,100.0
+S1_C2_sh0.10_weak_H1.0_u0.5,5,not reached before next fault,,56.749
+S1_C2_sh0.10_weak_H1.0_u0.5,6,reached,13.8051,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5,1,not reached before next fault,,98.98
+S1_C3_sh0.10_weak_H1.0_u0.5,2,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5,3,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5,4,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5,5,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5,6,reached,0.4951,100.0
+S2_C1_sh0.10_weak_H1.0_u0.5,1,reached,13.8001,100.0
+S2_C2_sh0.10_weak_H1.0_u0.5,1,reached,13.8001,100.0
+S2_C3_sh0.10_weak_H1.0_u0.5,1,reached,0.4951,100.0
+S3_C1_sh0.10_weak_H1.0_u0.5,1,reached,13.801767,100.0
+S3_C1_sh0.10_weak_H1.0_u0.5,2,not reached by end,,92.0
+S3_C2_sh0.10_weak_H1.0_u0.5,1,reached,13.801767,100.0
+S3_C2_sh0.10_weak_H1.0_u0.5,2,reached,13.8001,100.0
+S3_C3_sh0.10_weak_H1.0_u0.5,1,reached,0.4951,100.0
+S3_C3_sh0.10_weak_H1.0_u0.5,2,reached,0.4951,100.0
+S1_C1_sh0.05_weak_H1.0_u0.5,1,not reached before next fault,,50.0
+S1_C1_sh0.05_weak_H1.0_u0.5,2,not reached before next fault,,92.0
+S1_C1_sh0.05_weak_H1.0_u0.5,3,not reached before next fault,,4.5443
+S1_C1_sh0.05_weak_H1.0_u0.5,4,not reached before next fault,,0.0
+S1_C1_sh0.05_weak_H1.0_u0.5,5,not reached before next fault,,0.0
+S1_C1_sh0.05_weak_H1.0_u0.5,6,not reached by end,,0.0
+S1_C3_sh0.05_weak_H1.0_u0.5,1,not reached before next fault,,98.98
+S1_C3_sh0.05_weak_H1.0_u0.5,2,reached,0.4951,100.0
+S1_C3_sh0.05_weak_H1.0_u0.5,3,reached,0.4951,100.0
+S1_C3_sh0.05_weak_H1.0_u0.5,4,reached,0.4951,100.0
+S1_C3_sh0.05_weak_H1.0_u0.5,5,reached,0.4951,100.0
+S1_C3_sh0.05_weak_H1.0_u0.5,6,reached,0.4951,100.0
+S1_C1_sh0.20_weak_H1.0_u0.5,1,not reached before next fault,,50.0
+S1_C1_sh0.20_weak_H1.0_u0.5,2,not reached before next fault,,92.0
+S1_C1_sh0.20_weak_H1.0_u0.5,3,not reached before next fault,,4.5443
+S1_C1_sh0.20_weak_H1.0_u0.5,4,not reached before next fault,,0.0
+S1_C1_sh0.20_weak_H1.0_u0.5,5,not reached before next fault,,0.0
+S1_C1_sh0.20_weak_H1.0_u0.5,6,not reached by end,,0.0
+S1_C3_sh0.20_weak_H1.0_u0.5,1,not reached before next fault,,98.98
+S1_C3_sh0.20_weak_H1.0_u0.5,2,reached,0.4951,100.0
+S1_C3_sh0.20_weak_H1.0_u0.5,3,reached,0.4951,100.0
+S1_C3_sh0.20_weak_H1.0_u0.5,4,reached,0.4951,100.0
+S1_C3_sh0.20_weak_H1.0_u0.5,5,reached,0.4951,100.0
+S1_C3_sh0.20_weak_H1.0_u0.5,6,reached,0.4951,100.0
+S1_C1_sh0.10_strong_H1.0_u0.5,1,not reached before next fault,,50.0
+S1_C1_sh0.10_strong_H1.0_u0.5,2,not reached before next fault,,92.0
+S1_C1_sh0.10_strong_H1.0_u0.5,3,not reached before next fault,,4.5443
+S1_C1_sh0.10_strong_H1.0_u0.5,4,not reached before next fault,,0.0
+S1_C1_sh0.10_strong_H1.0_u0.5,5,not reached before next fault,,0.0
+S1_C1_sh0.10_strong_H1.0_u0.5,6,not reached by end,,0.0
+S1_C3_sh0.10_strong_H1.0_u0.5,1,not reached before next fault,,98.98
+S1_C3_sh0.10_strong_H1.0_u0.5,2,reached,0.4951,100.0
+S1_C3_sh0.10_strong_H1.0_u0.5,3,reached,0.4951,100.0
+S1_C3_sh0.10_strong_H1.0_u0.5,4,reached,0.4951,100.0
+S1_C3_sh0.10_strong_H1.0_u0.5,5,reached,0.4951,100.0
+S1_C3_sh0.10_strong_H1.0_u0.5,6,reached,0.4951,100.0
+S1_C1_sh0.10_weak_H0.5_u0.5,1,not reached before next fault,,50.0
+S1_C1_sh0.10_weak_H0.5_u0.5,2,not reached before next fault,,92.0
+S1_C1_sh0.10_weak_H0.5_u0.5,3,not reached before next fault,,4.5443
+S1_C1_sh0.10_weak_H0.5_u0.5,4,not reached before next fault,,0.0
+S1_C1_sh0.10_weak_H0.5_u0.5,5,not reached before next fault,,0.0
+S1_C1_sh0.10_weak_H0.5_u0.5,6,not reached by end,,0.0
+S1_C3_sh0.10_weak_H0.5_u0.5,1,not reached before next fault,,98.98
+S1_C3_sh0.10_weak_H0.5_u0.5,2,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H0.5_u0.5,3,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H0.5_u0.5,4,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H0.5_u0.5,5,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H0.5_u0.5,6,reached,0.4951,100.0
+S1_C1_sh0.10_weak_H2.0_u0.5,1,not reached before next fault,,50.0
+S1_C1_sh0.10_weak_H2.0_u0.5,2,not reached before next fault,,92.0
+S1_C1_sh0.10_weak_H2.0_u0.5,3,not reached before next fault,,4.5443
+S1_C1_sh0.10_weak_H2.0_u0.5,4,not reached before next fault,,0.0
+S1_C1_sh0.10_weak_H2.0_u0.5,5,not reached before next fault,,0.0
+S1_C1_sh0.10_weak_H2.0_u0.5,6,not reached by end,,0.0
+S1_C3_sh0.10_weak_H2.0_u0.5,1,not reached before next fault,,98.98
+S1_C3_sh0.10_weak_H2.0_u0.5,2,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H2.0_u0.5,3,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H2.0_u0.5,4,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H2.0_u0.5,5,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H2.0_u0.5,6,reached,0.4951,100.0
+S1_C1_sh0.10_weak_H1.0_u0.8,1,not reached before next fault,,20.0
+S1_C1_sh0.10_weak_H1.0_u0.8,2,not reached before next fault,,92.0
+S1_C1_sh0.10_weak_H1.0_u0.8,3,not reached before next fault,,2.4709
+S1_C1_sh0.10_weak_H1.0_u0.8,4,not reached before next fault,,0.0
+S1_C1_sh0.10_weak_H1.0_u0.8,5,not reached before next fault,,0.0
+S1_C1_sh0.10_weak_H1.0_u0.8,6,not reached by end,,0.0
+S1_C3_sh0.10_weak_H1.0_u0.8,1,not reached before next fault,,98.368
+S1_C3_sh0.10_weak_H1.0_u0.8,2,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H1.0_u0.8,3,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H1.0_u0.8,4,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H1.0_u0.8,5,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H1.0_u0.8,6,reached,0.4951,100.0
+S1_C1_sh0.10_weak_H1.0_u0.5_Li,1,not reached before next fault,,50.0
+S1_C1_sh0.10_weak_H1.0_u0.5_Li,2,not reached before next fault,,92.0
+S1_C1_sh0.10_weak_H1.0_u0.5_Li,3,not reached before next fault,,4.5443
+S1_C1_sh0.10_weak_H1.0_u0.5_Li,4,not reached before next fault,,0.0
+S1_C1_sh0.10_weak_H1.0_u0.5_Li,5,not reached before next fault,,0.0
+S1_C1_sh0.10_weak_H1.0_u0.5_Li,6,not reached by end,,0.0
+S1_C1_sh0.10_weak_H1.0_u0.5_xf0.027,1,not reached before next fault,,76.0
+S1_C1_sh0.10_weak_H1.0_u0.5_xf0.027,2,not reached before next fault,,96.0
+S1_C1_sh0.10_weak_H1.0_u0.5_xf0.027,3,not reached before next fault,,58.8165
+S1_C1_sh0.10_weak_H1.0_u0.5_xf0.027,4,not reached before next fault,,60.0
+S1_C1_sh0.10_weak_H1.0_u0.5_xf0.027,5,not reached before next fault,,56.5399
+S1_C1_sh0.10_weak_H1.0_u0.5_xf0.027,6,not reached by end,,60.0
+S1_C3_sh0.10_weak_H1.0_u0.5_Li,1,not reached before next fault,,98.98
+S1_C3_sh0.10_weak_H1.0_u0.5_Li,2,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5_Li,3,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5_Li,4,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5_Li,5,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5_Li,6,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5_xf0.027,1,not reached before next fault,,98.98
+S1_C3_sh0.10_weak_H1.0_u0.5_xf0.027,2,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5_xf0.027,3,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5_xf0.027,4,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5_xf0.027,5,reached,0.4951,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5_xf0.027,6,reached,0.4951,100.0
+S1_C1_sh0.10_weak_H1.0_u0.5_dt2.5ms,1,not reached before next fault,,50.0
+S1_C1_sh0.10_weak_H1.0_u0.5_dt2.5ms,2,not reached before next fault,,92.0
+S1_C1_sh0.10_weak_H1.0_u0.5_dt2.5ms,3,not reached before next fault,,4.5443
+S1_C1_sh0.10_weak_H1.0_u0.5_dt2.5ms,4,not reached before next fault,,0.0
+S1_C1_sh0.10_weak_H1.0_u0.5_dt2.5ms,5,not reached before next fault,,0.0
+S1_C1_sh0.10_weak_H1.0_u0.5_dt2.5ms,6,not reached by end,,0.0
+S1_C3_sh0.10_weak_H1.0_u0.5_dt2.5ms,1,not reached before next fault,,98.98
+S1_C3_sh0.10_weak_H1.0_u0.5_dt2.5ms,2,reached,0.4926,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5_dt2.5ms,3,reached,0.4901,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5_dt2.5ms,4,reached,0.4901,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5_dt2.5ms,5,reached,0.4926,100.0
+S1_C3_sh0.10_weak_H1.0_u0.5_dt2.5ms,6,reached,0.4926,100.0
